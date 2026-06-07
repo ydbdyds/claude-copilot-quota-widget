@@ -1,0 +1,10 @@
+# Python virtualenv for the claude.ai official-% fetcher (machine-local)
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# runtime caches/state (written to $TMPDIR, but ignore if any land here)
+quota_widget_*.json
